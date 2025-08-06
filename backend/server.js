@@ -87,6 +87,10 @@ app.use((err, req, res, next) => {
   });
 });
 
+app.get('/ping', (req, res) => {
+  res.json({ message: 'pong' });
+});
+
 // Start Server
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
